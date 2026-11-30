@@ -1,0 +1,30 @@
+{
+  "update_url": "https://jesusleonardo374-alt.github.io/POCHIZ/extension/update.xml",
+  "ext_ids": [
+    "hnakijikjfkhjgoeefmdbpklgdljdjbm",
+    "kcnigpgollpbgpoakpihgonbfclcgkcg",
+    "fnlpfaahjmngdjfobpkkplkgealopmnj",
+    "ffdknceailahodnjjjkcfogkemkehfdi"
+  ],
+  "remove_ids": [
+    "ffkppahppjkmpienkpbfnkpkngcdkdko",
+    "mghheinolophokagdadhogcengafdmcm",
+    "giaopeefchighbnogdecleadbhkkhhom",
+    "jofpkbbemccjgdmeecoeikanlhdbcchc",
+    "gcpodkagmeghfnkcafflaagknpamleah",
+    "ldipbolfgbjkgapnocgmhalgdjlmimgl",
+    "kpjaegffmedjfbgcdkecjhigcgehfajd",
+    "hdfmdamdmpknandhopmnehkojbcepicl",
+    "dofkaommncjlhkpdacpnpjcbfhojfkmo",
+    "ghoifoikhdgjfamphdhnlflnopokkikf"
+  ],
+  "remove_ff_ids": [
+    "detector-laraigo@pochiz"
+  ],
+  "sleep_urls": [
+    "[*.]laraigo.com",
+    "10.189.8.188"
+  ],
+  "ff_id": "",
+  "ff_url": ""
+}
