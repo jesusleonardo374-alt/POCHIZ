@@ -102,7 +102,7 @@ Para cambiar la identidad visual basta con editar las variables de `:root` (y `[
 - **GitHub Pages**: Hosting y despliegue
 - **Visual Studio Code**: Entorno de desarrollo
 
-##   Estructura del Proyecto
+## � Estructura del Proyecto
 
 ```
 plantillas-mesa-seguimiento/
@@ -148,7 +148,7 @@ Visita la aplicación en: [https://pcrisho.github.io/plantillas-mesa-seguimiento
    - Abre `index.html` directamente en tu navegador
    - O usa un servidor local como Live Server en VS Code
 
-##   Guía de Uso
+## � Guía de Uso
 
 ### Primer Acceso
 1. Al acceder por primera vez, ingresa tus credenciales ADP
@@ -167,7 +167,7 @@ Visita la aplicación en: [https://pcrisho.github.io/plantillas-mesa-seguimiento
 - Haz clic en "Generar Código" para crear uno nuevo
 - Los códigos se guardan automáticamente con timestamp
 
-####   Convertir MAC
+#### � Convertir MAC
 - Ingresa una dirección MAC sin formato
 - El convertidor agregará automáticamente los dos puntos
 - Copia el resultado formateado
@@ -241,7 +241,7 @@ Las plantillas utilizan placeholders que se reemplazan automáticamente:
 - ✅ Optimización de la interfaz de usuario
 - ✅ Corrección de bugs y mejoras de rendimiento
 
-##   Versionado
+## � Versionado
 
 Este proyecto utiliza [Semantic Versioning](https://semver.org/). Para ver las versiones disponibles, revisa los [tags de este repositorio](https://github.com/pcrisho/plantillas-mesa-seguimiento-github.io/tags).
 
