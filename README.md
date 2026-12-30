@@ -102,7 +102,7 @@ Para cambiar la identidad visual basta con editar las variables de `:root` (y `[
 - **GitHub Pages**: Hosting y despliegue
 - **Visual Studio Code**: Entorno de desarrollo
 
-## � Estructura del Proyecto
+##   Estructura del Proyecto
 
 ```
 plantillas-mesa-seguimiento/
@@ -125,8 +125,30 @@ plantillas-mesa-seguimiento/
 │   └── img/                 # Imágenes y recursos
 │       ├── icon.svg         # Icono de la aplicación
 │       └── [modelos]/       # Imágenes de equipos
+```
 
-## � Guía de Uso
+## 🚀 Instalación y Uso
+
+### Acceso en Línea
+Visita la aplicación en: [https://pcrisho.github.io/plantillas-mesa-seguimiento-github.io/](https://pcrisho.github.io/plantillas-mesa-seguimiento-github.io/)
+
+### Instalación Local
+
+1. **Clona el repositorio**:
+   ```bash
+   git clone https://github.com/pcrisho/plantillas-mesa-seguimiento-github.io.git
+   ```
+
+2. **Navega al directorio**:
+   ```bash
+   cd plantillas-mesa-seguimiento-github.io
+   ```
+
+3. **Abre en tu navegador**:
+   - Abre `index.html` directamente en tu navegador
+   - O usa un servidor local como Live Server en VS Code
+
+##   Guía de Uso
 
 ### Primer Acceso
 1. Al acceder por primera vez, ingresa tus credenciales ADP
@@ -145,7 +167,7 @@ plantillas-mesa-seguimiento/
 - Haz clic en "Generar Código" para crear uno nuevo
 - Los códigos se guardan automáticamente con timestamp
 
-#### � Convertir MAC
+####   Convertir MAC
 - Ingresa una dirección MAC sin formato
 - El convertidor agregará automáticamente los dos puntos
 - Copia el resultado formateado
@@ -219,9 +241,9 @@ Las plantillas utilizan placeholders que se reemplazan automáticamente:
 - ✅ Optimización de la interfaz de usuario
 - ✅ Corrección de bugs y mejoras de rendimiento
 
-## � Versionado
+##   Versionado
 
-Este proyecto utiliza [Semantic Versioning](https://semver.org/). Para ver las versiones disponibles, revisa los [tags de este repositorio].
+Este proyecto utiliza [Semantic Versioning](https://semver.org/). Para ver las versiones disponibles, revisa los [tags de este repositorio](https://github.com/pcrisho/plantillas-mesa-seguimiento-github.io/tags).
 
 ## 📄 Licencia
 
@@ -229,14 +251,27 @@ Este proyecto está bajo la Licencia MIT. Consulta el archivo [LICENSE](LICENSE)
 
 ## 👥 Autor
 
-### HITSS POCHIZ
+### Roberto Paolo Crisóstomo Berrocal
+- **GitHub**: [@pcrisho](https://github.com/pcrisho)
+- **LinkedIn**: [paolo-crisostomo](https://linkedin.com/in/paolo-crisostomo/)
+- **Email**: Disponible en GitHub
 
 ## 🙏 Agradecimientos
 
 - Al equipo de Mesa de Seguimiento Hitss por el feedback constante
 - A los usuarios que han contribuido con sugerencias y mejoras
 - A la comunidad de desarrolladores que han inspirado este proyecto
-  
+
+## 📞 Soporte
+
+Si encuentras algún bug o tienes sugerencias:
+
+1. **Issues**: [Crear un issue](https://github.com/pcrisho/plantillas-mesa-seguimiento-github.io/issues)
+2. **Discusiones**: [Iniciar una discusión](https://github.com/pcrisho/plantillas-mesa-seguimiento-github.io/discussions)
+3. **Email**: A través del perfil de GitHub
+
+---
+
 ## 🚀 Roadmap
 
 ### Próximas Versiones
@@ -259,4 +294,4 @@ Este proyecto está bajo la Licencia MIT. Consulta el archivo [LICENSE](LICENSE)
 
 **⭐ Si este proyecto te ha sido útil, ¡no olvides darle una estrella!**
 
-*Última actualización: OCTUBRE 22 - 2026 - Versión 5.1.0*
+*Última actualización: Agosto 2025 - Versión 2.1.0*
