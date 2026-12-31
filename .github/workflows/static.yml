@@ -33,11 +33,47 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      - name: Preparar sitio
+        run: |
+          mkdir _site
+          cp -r web/. _site/
+          cp -r extension extension-keepalive _site/
+      - name: Generar usuarios
+        env:
+          PANEL_USERS: ${{ secrets.PANEL_USERS }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, secrets
+          from concurrent.futures import ThreadPoolExecutor
+          ITER = 600000
+          salt = secrets.token_bytes(16)
+          pares = []
+          for linea in os.environ["PANEL_USERS"].splitlines():
+              usuario, sep, clave = linea.strip().partition(":")
+              usuario, clave = usuario.strip().upper(), clave.strip()
+              if usuario and sep and clave:
+                  if clave.isdigit():
+                      clave = clave.lstrip("0")
+                  pares.append(usuario + ":" + clave)
+          if not pares:
+              raise SystemExit("Falta el secreto PANEL_USERS")
+          def huella(par):
+              return hashlib.pbkdf2_hmac("sha256", par.encode(), salt, ITER).hex()
+          with ThreadPoolExecutor(os.cpu_count()) as pool:
+              claves = sorted(pool.map(huella, pares))
+          panel = pathlib.Path("_site/panel-hitss")
+          datos = {"salt": salt.hex(), "iter": ITER, "keys": claves}
+          (panel / "js/users.js").write_text("HITSS.auth = " + json.dumps(datos) + ";")
+          index = panel / "index.html"
+          version = os.environ["GITHUB_RUN_ID"]
+          index.write_text(index.read_text(encoding="utf-8").replace("js/users.js", "js/users.js?v=" + version), encoding="utf-8")
+          print("Usuarios cargados:", len(claves))
+          PY
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          # Upload entire repository
-          path: 'web'
+          # web + carpetas de las extensiones
+          path: '_site'
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
