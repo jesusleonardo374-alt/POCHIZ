@@ -42,11 +42,6 @@ HITSS.categories.push({
       url:   "https://app.powerbi.com/links/WZ1OiGRzDf?ctid=5fd5460a-b425-49de-9bd0-fcd26270d30c&pbi_source=linkShare"
     },
     {
-      title: "Fija Masiva Acumulado",
-      desc:  "Acumulado de Fija Masiva.",
-      url:   "https://app.powerbi.com/links/EApyLkhGeW?ctid=5fd5460a-b425-49de-9bd0-fcd26270d30c&pbi_source=linkShare"
-    },
-    {
       title: "Dotación y Reporte de Ausentismo",
       desc:  "Dotación del personal y ausentismo.",
       url:   "https://app.powerbi.com/links/yEfDSWGYIy?ctid=5fd5460a-b425-49de-9bd0-fcd26270d30c&pbi_source=linkShare"

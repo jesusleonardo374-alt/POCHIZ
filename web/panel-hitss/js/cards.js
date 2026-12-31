@@ -11,7 +11,9 @@
       '<span class="chip">' + H.esc(r.cat.name) + "</span>" +
       "<h3>" + H.esc(r.title) + "</h3><p>" + H.esc(r.desc) + "</p>" +
       '<div class="actions">' +
-      (r.url.indexOf("/view?r=") > -1
+      (!r.url
+        ? '<span class="btn ghost">Sin enlace por ahora</span>'
+        : r.url.indexOf("/view?r=") > -1
         ? '<button class="btn primary" data-open="' + r.id + '">' + H.icons.eye + "Ver reporte</button>" +
           '<a class="btn ghost" href="' + H.esc(r.url) + '" target="_blank" rel="noopener">' + H.icons.ext + "Pestaña nueva</a>"
         : '<a class="btn primary" href="' + H.esc(r.url) + '" target="_blank" rel="noopener">' + H.icons.ext + "Abrir reporte</a>") +
