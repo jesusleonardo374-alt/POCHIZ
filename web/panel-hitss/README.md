@@ -24,7 +24,7 @@ js/
 ```
 
 ## Tareas comunes
-- **Cambiar la contraseña:** `password` en `js/config.js`. Es solo una barrera visual: quien revise el código puede verla.
+- **Usuarios:** secreto `PANEL_USERS` en GitHub (una línea `usuario:contraseña`) y luego Actions → Run workflow.
 - **Agregar un reporte:** abre el archivo de su categoría en `js/data/` y copia un bloque `{ title, desc, url }`.
 - **Nueva categoría:** copia un archivo de `js/data/`, cambia `slug`, `name`, `color`, `theme` y añade su `<script>` en `index.html` (sección "configuración y datos").
 - **Colores de tarjeta:** temas `c-red`, `c-black`, `c-wine` en `css/cards.css`.

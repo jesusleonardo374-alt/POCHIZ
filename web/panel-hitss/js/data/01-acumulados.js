@@ -3,7 +3,7 @@
 HITSS.categories.push({
   slug:  "acumulados",
   name:  "Acumulados D-1",
-  color: "#E52727",   // punto de color en la barra lateral
+  color: "#324182",   // punto de color en la barra lateral
   theme: "c-red",                  // c-red | c-black | c-wine  (ver css/cards.css)
   reports: [
     {

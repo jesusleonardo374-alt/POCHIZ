@@ -9,14 +9,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="css/variables.css?v=2">
-<link rel="stylesheet" href="css/base.css?v=2">
-<link rel="stylesheet" href="css/layout.css?v=2">
-<link rel="stylesheet" href="css/sidebar.css?v=2">
-<link rel="stylesheet" href="css/cards.css?v=2">
-<link rel="stylesheet" href="css/viewer.css?v=2">
-<link rel="stylesheet" href="css/responsive.css?v=2">
-<link rel="stylesheet" href="css/auth.css?v=2">
+<link rel="stylesheet" href="css/variables.css?v=4">
+<link rel="stylesheet" href="css/base.css?v=4">
+<link rel="stylesheet" href="css/layout.css?v=4">
+<link rel="stylesheet" href="css/sidebar.css?v=4">
+<link rel="stylesheet" href="css/cards.css?v=4">
+<link rel="stylesheet" href="css/viewer.css?v=4">
+<link rel="stylesheet" href="css/responsive.css?v=4">
+<link rel="stylesheet" href="css/auth.css?v=4">
 </head>
 <body class="locked">
 
@@ -25,8 +25,10 @@
   <form class="gate-box" id="gateForm">
     <img src="assets/img/logo-hitss.png" alt="HITSS">
     <h1>Panel de reportes</h1>
+    <label for="user">Usuario</label>
+    <input id="user" type="text" autocomplete="username" required autofocus>
     <label for="pass">Contraseña</label>
-    <input id="pass" type="password" autocomplete="current-password" required autofocus>
+    <input id="pass" type="password" autocomplete="current-password" required>
     <p class="gate-error" id="gateError" role="alert"></p>
     <button type="submit">Ingresar</button>
   </form>
@@ -96,17 +98,18 @@
 </div>
 
 <!-- 1) configuración y datos -->
-<script src="js/config.js?v=2"></script>
-<script src="js/data/01-acumulados.js?v=2"></script>
-<script src="js/data/02-en-linea.js?v=2"></script>
-<script src="js/data/03-calidad.js?v=2"></script>
+<script src="js/config.js?v=4"></script>
+<script src="js/data/01-acumulados.js?v=4"></script>
+<script src="js/data/02-en-linea.js?v=4"></script>
+<script src="js/data/03-calidad.js?v=4"></script>
 <!-- 2) módulos -->
-<script src="js/utils.js?v=2"></script>
-<script src="js/sidebar.js?v=2"></script>
-<script src="js/cards.js?v=2"></script>
-<script src="js/viewer.js?v=2"></script>
-<script src="js/auth.js?v=2"></script>
+<script src="js/utils.js?v=4"></script>
+<script src="js/sidebar.js?v=4"></script>
+<script src="js/cards.js?v=4"></script>
+<script src="js/viewer.js?v=4"></script>
+<script src="js/users.js"></script>
+<script src="js/auth.js?v=4"></script>
 <!-- 3) arranque -->
-<script src="js/main.js?v=2"></script>
+<script src="js/main.js?v=4"></script>
 </body>
 </html>

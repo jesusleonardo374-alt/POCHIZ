@@ -3,7 +3,6 @@ window.HITSS = {
   categories: [],            // se llena desde js/data/*.js
   state: { cat: "all", query: "" },
   config: {
-    password:    "987654321",   // contraseña de ingreso: cámbiala aquí
     brandName:   "HITSS",
     brandSub:    "Panel de reportes",
     heroTitle:   'Todos tus reportes en <em>un solo lugar</em>',

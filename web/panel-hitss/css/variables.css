@@ -1,19 +1,21 @@
 /* ===== Tokens de diseño: aquí se cambian colores y medidas globales ===== */
 :root{
-  /* Marca HITSS */
-  --red:#E52727;
-  --red-deep:#B00610;
-  --red-dark:#6E0009;
-  --black:#0B0B0D;
+  /* Paleta del tablero. --red es ahora el azul de acento */
+  --navy:#324182;
+  --orange:#F59E0B;
+  --red:#0F6CBD;
+  --red-deep:#324182;
+  --red-dark:#102542;
+  --black:#102542;
 
   /* Texto y líneas */
-  --ink:#14141A;
+  --ink:#102542;
   --gray:#5B5F6B;
-  --line:#DAE2EE;
+  --line:#DDE1E9;
 
   /* Fondos */
-  --bg:#E4EBF5;            /* fondo pastel azul-grisáceo del contenido */
-  --bg-soft:#EEF2F9;       /* campos de búsqueda, chips */
+  --bg:#F3F4F6;            /* fondo gris claro del contenido */
+  --bg-soft:#EEF0F5;       /* campos de búsqueda, chips */
   --panel:#FFFFFF;
 
   /* Medidas */

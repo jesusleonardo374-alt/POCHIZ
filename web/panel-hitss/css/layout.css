@@ -3,7 +3,7 @@
 
 .main{overflow-y:auto;position:relative;min-width:0}
 
-.topbar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;padding:14px 56px;background:linear-gradient(var(--bg) 70%,rgba(228,235,245,0))}
+.topbar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;padding:14px 56px;background:linear-gradient(var(--bg) 70%,rgba(243,244,246,0))}
 .crumb{font-size:13px;font-weight:600;color:var(--gray)}
 
 .home{padding:18px 56px 56px;max-width:1320px}

@@ -3,7 +3,7 @@
 HITSS.categories.push({
   slug:  "calidad",
   name:  "Calidad",
-  color: "#7C0613",   // punto de color en la barra lateral
+  color: "#0F6CBD",   // punto de color en la barra lateral
   theme: "c-wine",                  // c-red | c-black | c-wine  (ver css/cards.css)
   reports: [
     {

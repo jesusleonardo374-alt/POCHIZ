@@ -3,7 +3,7 @@
 HITSS.categories.push({
   slug:  "en-linea",
   name:  "En línea",
-  color: "#14141A",   // punto de color en la barra lateral
+  color: "#102542",   // punto de color en la barra lateral
   theme: "c-black",                  // c-red | c-black | c-wine  (ver css/cards.css)
   reports: [
     {

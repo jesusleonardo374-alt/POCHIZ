@@ -11,7 +11,7 @@
 .search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--gray)}
 .search input{width:100%;height:44px;border:1px solid var(--line);background:var(--bg-soft);border-radius:12px;padding:0 14px 0 38px;font:inherit;font-size:14px;color:var(--ink);outline:none;transition:border-color .15s,box-shadow .15s,background .15s}
 .search input::placeholder{color:var(--gray)}
-.search input:focus{border-color:var(--red);background:#fff;box-shadow:0 0 0 3px rgba(229,39,39,.14)}
+.search input:focus{border-color:var(--red);background:#fff;box-shadow:0 0 0 3px rgba(15,108,189,.2)}
 
 .cat-title{margin:26px 6px 10px;font-size:12.5px;font-weight:600;color:var(--gray)}
 .cats{display:flex;flex-direction:column;gap:6px}
@@ -26,3 +26,16 @@
 
 .side-foot{margin-top:auto;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px;color:var(--gray);line-height:1.5}
 .side-foot b{display:block;color:var(--ink);font-weight:700;font-size:13.5px;margin-top:2px}
+
+/* Menú en azul marino, como la barra del tablero */
+.sidebar{background:var(--navy);color:#fff;border-right-color:var(--navy)}
+.brand img{width:50px;background:#fff;border-radius:10px;padding:5px}
+.brand small,.cat-title,.side-foot{color:#D5DAF0}
+.side-foot{border-top-color:rgba(255,255,255,.2)}
+.side-foot b{color:#fff}
+.search input{color:#102542}
+.cat:hover{background:rgba(255,255,255,.1)}
+.cat .n{background:rgba(255,255,255,.14);color:#fff}
+.cat.active{background:var(--red)}
+.cat.active .dot{background:var(--orange)}
+.cat .dot{box-shadow:0 0 0 1px rgba(255,255,255,.7)}

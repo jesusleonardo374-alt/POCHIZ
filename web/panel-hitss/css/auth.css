@@ -2,11 +2,12 @@
 body.locked .app { display: none; }
 .gate { position: fixed; inset: 0; display: grid; place-items: center; padding: 20px; }
 .gate[hidden] { display: none; }
-.gate-box { width: min(100%, 360px); display: flex; flex-direction: column; gap: 10px; padding: 32px; background: #fff; border-top: 6px solid #E52727; border-radius: 14px; box-shadow: 0 16px 40px rgba(20,20,26,.14); }
+.gate-box { width: min(100%, 360px); display: flex; flex-direction: column; gap: 10px; padding: 32px; background: #fff; border-top: 6px solid #0F6CBD; border-radius: 14px; box-shadow: 0 16px 40px rgba(16,37,66,.16); }
 .gate-box img { width: 56px; height: 56px; object-fit: contain; }
-.gate-box h1 { font-size: 1.4rem; color: #14141A; }
-.gate-box label { font-weight: 600; font-size: .9rem; color: #14141A; }
+.gate-box h1 { font-size: 1.4rem; color: #102542; }
+.gate-box label { font-weight: 600; font-size: .9rem; color: #102542; }
 .gate-box input { font: inherit; padding: 11px 12px; border: 1px solid #c9c9d1; border-radius: 8px; }
-.gate-box button { font: inherit; font-weight: 700; padding: 12px; border: 0; border-radius: 8px; background: #E52727; color: #fff; cursor: pointer; }
-.gate-box input:focus-visible, .gate-box button:focus-visible { outline: 3px solid #14141A; outline-offset: 2px; }
-.gate-error { min-height: 1.2em; font-size: .85rem; color: #7C0613; }
+.gate-box button { font: inherit; font-weight: 700; padding: 12px; border: 0; border-radius: 8px; background: #0F6CBD; color: #fff; cursor: pointer; }
+.gate-box input:focus-visible, .gate-box button:focus-visible { outline: 3px solid #102542; outline-offset: 2px; }
+.gate-error { min-height: 1.2em; font-size: .85rem; color: #B42318; }
+.gate-box button:disabled { opacity: .6; cursor: wait; }
