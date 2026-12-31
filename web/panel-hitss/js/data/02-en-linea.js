@@ -9,32 +9,32 @@ HITSS.categories.push({
     {
       title: "Fotos",
       desc:  "Registro fotográfico del día.",
-      url:   "https://app.powerbi.com/view?r=eyJrIjoiYjEzODJiODktMDc0MS00ZjE0LTllMzAtMTY2MDliYWNmZTJkIiwidCI6IjVmZDU0NjBhLWI0MjUtNDlkZS05YmQwLWZjZDI2MjcwZDMwYyIsImMiOjR9"
+      url:   ""
     },
     {
       title: "TNPS",
       desc:  "Satisfacción del cliente del día.",
-      url:   "https://app.powerbi.com/view?r=eyJrIjoiMGZhN2JkZTItOGI2OS00ZWMyLTk1OGEtNWExYmEwMTMzY2MyIiwidCI6IjVmZDU0NjBhLWI0MjUtNDlkZS05YmQwLWZjZDI2MjcwZDMwYyIsImMiOjR9"
+      url:   ""
     },
     {
       title: "BO – Seguimiento",
       desc:  "Operación de Back Office del día.",
-      url:   "https://app.powerbi.com/links/WZ1OiGRzDf?ctid=5fd5460a-b425-49de-9bd0-fcd26270d30c&pbi_source=linkShare"
+      url:   ""
     },
     {
       title: "Programación",
       desc:  "Panel de Programación.",
-      url:   "https://app.powerbi.com/view?r=eyJrIjoiNzkxMjkwNzgtNDc0Ny00ZDI5LWJhYjUtNWY0ZGIwNDEwM2JlIiwidCI6IjVmZDU0NjBhLWI0MjUtNDlkZS05YmQwLWZjZDI2MjcwZDMwYyIsImMiOjR9"
+      url:   ""
     },
     {
       title: "Seguimiento Fija Masiva",
       desc:  "Panel del día.",
-      url:   "https://app.powerbi.com/view?r=eyJrIjoiYzVmZmFhMWQtN2M1Yi00MGE5LWE5MWQtNTIwMTk1OTMwMjJjIiwidCI6IjVmZDU0NjBhLWI0MjUtNDlkZS05YmQwLWZjZDI2MjcwZDMwYyIsImMiOjR9"
+      url:   ""
     },
     {
       title: "Back Office Fija",
       desc:  "Operación de Back Office Fija del día.",
-      url:   "https://app.powerbi.com/view?r=eyJrIjoiZThhMzY4MjEtZTU5MS00YzFjLWE4OGMtYmI1NWFiOWJlMzgyIiwidCI6IjVmZDU0NjBhLWI0MjUtNDlkZS05YmQwLWZjZDI2MjcwZDMwYyIsImMiOjR9"
+      url:   ""
     }
   ]
 });

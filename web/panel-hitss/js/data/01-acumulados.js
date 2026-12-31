@@ -9,12 +9,12 @@ HITSS.categories.push({
     {
       title: "Programadores",
       desc:  "Vista general de asignación y seguimiento de programadores en campo.",
-      url:   "https://app.powerbi.com/view?r=eyJrIjoiOWYwYTYzYWYtMmRlNS00YzJiLTk0ZTktZWQwN2NkZjYzOTUwIiwidCI6IjVmZDU0NjBhLWI0MjUtNDlkZS05YmQwLWZjZDI2MjcwZDMwYyIsImMiOjR9"
+      url:   "https://app.powerbi.com/links/k5DRxVrKQ8?ctid=5fd5460a-b425-49de-9bd0-fcd26270d30c&pbi_source=linkShare"
     },
     {
       title: "AMX – Programación Mesa Fija",
       desc:  "Ficha, avance de base y agenda de la mesa de programación fija.",
-      url:   "https://app.powerbi.com/links/k5DRxVrKQ8?ctid=5fd5460a-b425-49de-9bd0-fcd26270d30c&pbi_source=linkShare"
+      url:   "https://app.powerbi.com/links/EApyLkhGeW?ctid=5fd5460a-b425-49de-9bd0-fcd26270d30c&pbi_source=linkShare"
     },
     {
       title: "AMX – TNPS",
@@ -39,7 +39,7 @@ HITSS.categories.push({
     {
       title: "BO Buzón, WhatsApp y LD",
       desc:  "BI acumulado de Back Office para Buzón, Whatsapp y LD.",
-      url:   "https://app.powerbi.com/view?r=eyJrIjoiYzdmOWY4OTktZWQxZC00YzllLTg2OTQtYzA5MGQyODI5ZWFiIiwidCI6IjVmZDU0NjBhLWI0MjUtNDlkZS05YmQwLWZjZDI2MjcwZDMwYyIsImMiOjR9"
+      url:   "https://app.powerbi.com/links/WZ1OiGRzDf?ctid=5fd5460a-b425-49de-9bd0-fcd26270d30c&pbi_source=linkShare"
     },
     {
       title: "Fija Masiva Acumulado",

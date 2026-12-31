@@ -9,22 +9,22 @@ HITSS.categories.push({
     {
       title: "MINIMESAS",
       desc:  "Trazabilidad visual.",
-      url:   "https://app.powerbi.com/view?r=eyJrIjoiZjA1YTAxODEtMDMwMC00MjVlLTk0NWMtNTRlNGIxNWFhNDI2IiwidCI6IjVmZDU0NjBhLWI0MjUtNDlkZS05YmQwLWZjZDI2MjcwZDMwYyIsImMiOjR9"
+      url:   "https://app.powerbi.com/links/-QW5ZZFKwT?ctid=5fd5460a-b425-49de-9bd0-fcd26270d30c&pbi_source=linkShare"
     },
     {
       title: "BO FIJA",
       desc:  "Indicadores de gestión.",
-      url:   "https://app.powerbi.com/view?r=eyJrIjoiYmNiNjFiZTktYmFiNS00YTZmLWJhNDktZDdiMDg0MDQ2M2NiIiwidCI6IjVmZDU0NjBhLWI0MjUtNDlkZS05YmQwLWZjZDI2MjcwZDMwYyIsImMiOjR9"
+      url:   "https://app.powerbi.com/links/I1hxFVBT2o?ctid=5fd5460a-b425-49de-9bd0-fcd26270d30c&pbi_source=linkShare"
     },
     {
       title: "FALLAS",
       desc:  "Eficiencia operativa de incidencias.",
-      url:   "https://app.powerbi.com/view?r=eyJrIjoiZjY4NzBkNjUtNGMzNS00YTQ3LWFkNzctNTE0NmU0YzA0YTMwIiwidCI6IjVmZDU0NjBhLWI0MjUtNDlkZS05YmQwLWZjZDI2MjcwZDMwYyIsImMiOjR9"
+      url:   "https://app.powerbi.com/links/vddquJlKpt?ctid=5fd5460a-b425-49de-9bd0-fcd26270d30c&pbi_source=linkShare"
     },
     {
       title: "FORMACIÓN INICIAL",
       desc:  "Indicadores de rendimiento inicial.",
-      url:   "https://app.powerbi.com/view?r=eyJrIjoiYzc4M2VmNWItNjY0My00ZWMyLWJkODAtNmIzYWFmNGQ3Nzg0IiwidCI6IjVmZDU0NjBhLWI0MjUtNDlkZS05YmQwLWZjZDI2MjcwZDMwYyIsImMiOjR9"
+      url:   "https://app.powerbi.com/links/VmSX8a7jT-?ctid=5fd5460a-b425-49de-9bd0-fcd26270d30c&pbi_source=linkShare"
     }
   ]
 });
